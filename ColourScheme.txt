@@ -1,0 +1,14 @@
+section,type,name,role,foreground_name,background_name,hex,foreground_hex,background_hex,contrast_ratio,WCAG
+palette,colour,teal,Primary teal,,,,#00A8A8,,,
+palette,colour,coral,Coral accent,,,,#FF6F4C,,,
+palette,colour,lime,Lime accent,,,,#B7E45F,,,
+palette,colour,navy,Dark navy,,,,#163A70,,,
+palette,colour,aqua,Soft aqua,,,,#C7F4F2,,,
+palette,colour,mint,Light mint,,,,#E4FFE8,,,
+palette,colour,offwhite,Warm off-white,,,,#FDF9F5,,,
+contrast,text-background,navy_on_offwhite,AAA body text,navy,offwhite,,#163A70,#FDF9F5,10.70,AAA large & normal
+contrast,text-background,navy_on_mint,AAA body text,navy,mint,,#163A70,#E4FFE8,10.55,AAA large & normal
+contrast,text-background,navy_on_aqua,AAA body text,navy,aqua,,#163A70,#C7F4F2,9.42,AAA large & normal
+contrast,text-background,navy_on_lime,AAA body text,navy,lime,,#163A70,#B7E45F,7.62,AAA large & normal
+contrast,text-background,navy_on_coral,Large titles only,navy,coral,,#163A70,#FF6F4C,4.07,AA large only
+contrast,text-background,navy_on_teal,Large titles only,navy,teal,,#163A70,#00A8A8,3.83,AA large only
